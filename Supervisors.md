@@ -2,5 +2,6 @@ One server per zone is being elected supervisor or leader. The supervisor is lik
 
 ![scheme of supervisor and members](https://static.eyskens.me/dispatch%20supervisors.png)
 
+## voting
 Supervisors aren't quite democratic. To not add unnecessary complications a machine that is elected supervisor stays this till the server dies. 
 Once that happens, or at the start of a cluster in a zone a voting process starts. Machines cast a vote for themselves and Etcd will give those incremental numbers. Once the machine casted the vote it will check which one was first and becomes the new supervisor. 
