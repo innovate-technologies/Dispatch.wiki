@@ -7,7 +7,7 @@ Supervisors aren't quite democratic. To not add unnecessary complications a mach
 Once that happens, or at the start of a cluster in a zone a voting process starts. Machines cast a vote for themselves and Etcd will give those incremental numbers. Once the machine casted the vote it will check which one was first and becomes the new supervisor. 
 
 ## How to understand this as a non technical person?
-![Gopher with headphones and cap on](https://static.eyskens.me/dispatch-gopher-small.png)
+![Gopher with headphones and cap on](https://static.eyskens.me/dispatch-gopher-gh.png)
 
 *Just imagine a gopher sitting on a Taxi dispatch directing drivers*
 
