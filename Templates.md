@@ -3,4 +3,4 @@ Templates are re-usable units. They contain an `*` in their name which then is u
 ## How to understand this as a non technical person?
 ![Two identical papers with different names](https://static.eyskens.me/stolen-homework-gh.png)
 
-*Just imagine a gopher has copied your homework and only changed the name*
+*Just imagine a gopher has copied your homework and only changed their name*
